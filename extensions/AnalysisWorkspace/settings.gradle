@@ -1,0 +1,2 @@
+// 用途：定义独立的 Ghidra 分析工作区扩展项目。
+rootProject.name = 'AnalysisWorkspace'

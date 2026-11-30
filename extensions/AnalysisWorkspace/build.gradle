@@ -1,0 +1,22 @@
+// 用途：使用本机 Ghidra SDK 构建可选扩展，不修改 Ghidra 安装目录。
+def ghidraDir = providers.environmentVariable('GHIDRA_INSTALL_DIR').orNull
+if (!ghidraDir) {
+    throw new GradleException('Set GHIDRA_INSTALL_DIR to a Ghidra 12.2 installation')
+}
+apply from: new File(ghidraDir, 'support/buildExtension.gradle')
+
+// 独立启动需要正式发行版中的 CodeBrowser 工具模板资源。
+dependencies {
+    runtimeOnly files(new File(ghidraDir, 'Ghidra/Configurations/Public_Release/lib/Public_Release.jar'))
+}
+
+tasks.named('buildExtension') {
+    exclude 'scripts/**', '.runtime/**', '.gitignore'
+}
+
+tasks.register('writeWorkspaceClasspath') {
+    dependsOn classes
+    doLast {
+        file('build/workspace-classpath.txt').text = sourceSets.main.runtimeClasspath.asPath
+    }
+}

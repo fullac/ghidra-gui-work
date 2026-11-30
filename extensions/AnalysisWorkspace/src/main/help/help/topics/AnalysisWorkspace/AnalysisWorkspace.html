@@ -1,0 +1,27 @@
+<!-- 用途：说明可选工作区的原生操作、固定语义与边界。 -->
+<!DOCTYPE html>
+<html><head><title>Analysis Workspace</title>
+<link rel="stylesheet" type="text/css" href="help/shared/DefaultStyle.css"></head>
+<body><h1><a name="Overview"></a>Analysis Workspace</h1>
+<p>Open Window &gt; Analysis Workspace after enabling AnalysisWorkspacePlugin in File &gt; Configure.</p>
+<p>This optional floating provider does not rearrange existing providers, change the theme,
+or write to program data. Presets change only its internal layout.</p>
+<h2>Read, Trace and Compare</h2>
+<p>Read places pseudocode next to references. Trace gives references the first pane.
+Compare shows the current function and an independently pinned reference side by side.</p>
+<h2>Following and Fixed</h2>
+<p>Following tracks the native navigation location. Fixed keeps the current program and address.
+Pin for comparison stores a separate reference and opens Compare. Pins are locations, not historical
+database snapshots. Refresh reloads changes made in native editors. Closing a program clears its pins.</p>
+<h2>Unified navigation</h2>
+<p>Select a references row, then use Open in or its right-click menu. Double-click or Enter opens
+Listing. A preview's own right-click menu always targets that preview's location, not a selected row.
+Navigation to Decompiler or Function Graph requires the corresponding native plugin to be enabled.</p>
+<h2>Scope</h2>
+<p>Both preview panes use semantic syntax colors and the font from the native Decompiler theme.
+Code remains selectable and copyable. Pseudocode here is a read-only textual preview, not a replacement for the interactive native
+Decompiler. Use Open in Decompiler for token navigation, variable renaming and type editing.
+References show incoming references to the containing function entry (or selected data address),
+plus outgoing call sites' targets. Results are limited to 300 rows; the preview timeout is 15 seconds.
+Only the preset is saved with the tool configuration. Follow mode and pins reset next session.</p>
+</body></html>

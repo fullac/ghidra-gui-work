@@ -1,0 +1,26 @@
+# 用途：仅保留实现与使用说明，排除研究材料、图片、样本和本机运行产物。
+.DS_Store
+**/.gradle/
+**/build/
+**/dist/
+**/lib/
+**/.runtime/
+**/docs/
+**/notes/
+**/src/test/
+**/tests/
+**/fixtures/
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.pptx
+*.class
+*.o
+*.log
+*.gpr
+*.rep/
+*.lock
+.env
+.env.*

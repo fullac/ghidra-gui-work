@@ -1,0 +1,6 @@
+# 用途：排除扩展构建产物和隔离预览配置。
+.gradle/
+build/
+dist/
+lib/
+.runtime/

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 用途：将可选工作区帮助加入 Ghidra 原生帮助目录。 -->
+<tocroot>
+  <tocref id="Ghidra Functionality">
+    <tocdef id="AnalysisWorkspace" text="Analysis Workspace" target="help/topics/AnalysisWorkspace/AnalysisWorkspace.html#Overview" />
+  </tocref>
+</tocroot>
